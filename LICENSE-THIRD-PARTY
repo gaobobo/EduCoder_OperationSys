@@ -1,0 +1,38 @@
+Third-Party License Notices
+===========================
+
+Linux 0.11 source excerpts
+-------------------------
+
+The following source files contain Linux kernel code bearing the copyright
+notice "(C) 1991 Linus Torvalds":
+
+- Source/1-4/hd.c
+- Source/2.1.kehou-1/system_call.s
+- Source/2.1.kehou-2/sched.c
+- Source/2.3.kehou-2/signal.c
+- Source/2.3.kehou-2/system_call.s
+- Source/2.3.kehou-3/signal.c
+- Source/2.3.kehou-3/system_call.s
+- Source/2.3.kehou-4/main.c
+- Source/2.3.kehou-4/sys.c
+- Source/2.3.kehou-4/system_call.s
+- Source/3.2.kehou-1/exec.c
+- Source/3.2.kehou-1/fork.c
+- Source/3.2.kehou-2/main.c
+- Source/3.3.kehou-1/sched.c
+- Source/3.3.kehou-2/sched.c
+
+These files are from the Linux 0.11 era and are subject to the original
+1991 distribution terms published by Linus Torvalds, not the later GNU
+General Public License terms used by Linux. Those terms allowed redistribution
+of source and binaries only when the complete source was made available, did
+not permit profiting from distribution (including charging handling costs),
+and required the applicable copyright notices to be retained.
+
+The original terms are described in Linus Torvalds' 1991 announcement:
+https://mirror.math.princeton.edu/pub/oldlinux/Linus/Linux.html
+
+The repository's top-level LICENSE applies to this project's own material;
+it does not replace or change the terms applicable to these third-party
+source excerpts.
